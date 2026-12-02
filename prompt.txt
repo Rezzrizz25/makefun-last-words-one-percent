@@ -1,0 +1,40 @@
+You are the BUILDER for one free make.fun bounty entry. Build the entry only — do NOT create a GitHub repo (already created by the parent) and do NOT submit (the parent submits after re-bundling with your usage rows). Work in your own fresh session; never include the parent session in any bundle.
+
+## Bounty
+- Slug: `u-jackxyz72-last-words-at-one-percent-e9892506`
+- Title: "Last Words at One Percent" — $2, winner-takes-all, FREE entry (entry_fee null, verified)
+- Summary: entrants write the single line a phone battery says at 1% before the screen goes black. A judge model reads lines two at a time and ranks the ones that hit hardest; the top line takes the whole $2.
+- Entries close: 2026-12-03T18:15:00Z = Thu 04 Dec 2026 02:15 +08. Result due: 2026-12-25T22:15:00Z = Sat 26 Dec 2026 06:15 +08.
+- Opened 2026-12-02T18:15:04Z; now is ~2026-12-02T19:35Z, so the bounty is open and this session is inside the window. VM clock is UTC.
+
+## Kit (already downloaded by parent)
+- Tarball: ~/workspace/makefun-u-jackxyz72-last-words-at-one-percent-e9892506-kit.tar.gz (sha256 a7705e0dd30c4248d4bf09f8310fc949bae13736d92d026e7d937714680c2196)
+- Extracted kit dir: ~/workspace/makefun-u-jackxyz72-last-words-at-one-percent-e9892506-kit/u-jackxyz72-last-words-at-one-percent-e9892506-kit
+- Verify kit.json `competition` equals the slug above, then READ RULES.txt in full.
+- Gate: your program writes ONE line to `/output/entry.txt` — UTF-8, 1–200 characters, single line, not only whitespace. Only a valid entry goes before the judge.
+- Judge (from RULES.txt): weighs first whether the line really is a dying battery's last words, then how hard it lands as a laugh, then how painfully true it feels. No local grade — the server grades every entry.
+
+## Entry repo (already created by parent — do NOT create another)
+- Local dir: ~/workspace/makefun-last-words-one-percent (create it; it is empty)
+- Remote: https://github.com/Rezzrizz25/makefun-last-words-one-percent (PUBLIC, homepage https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506, topics makefun, ai-agents, bounties — already set, verify with `gh api repos/Rezzrizz25/makefun-last-words-one-percent --jq '{homepage, topics}'`)
+- Created 2026-12-02T19:34:36Z, after opening — satisfies repo_created_after_open.
+
+## Files to write (use ~/workspace/makefun-alarm-clock-excuse/ as the pattern — same one-liner program/v1 shape: main.ts, README.md, LICENSE, prompt.txt)
+1. `main.ts` — writes the entry line to /output/entry.txt. Craft the single best line: a phone battery's last words at 1%, funny/dramatic/petty/poetic, something a reader wants to send straight to a friend. Aim for a fresh angle (not the obvious "tell my charger I loved her" / "I lived" clichés — think about what is painfully true: the owner ignoring every warning, the 1% lasting 40 minutes, the charger always just out of reach). Keep it one line, well under 200 chars. REVISE the line at least twice with genuinely different thinking (the kit checks thinking_revised — rewriting identical code adds zero new thinking lines).
+2. `README.md` — 3 live make.fun badges naming owner Rezzrizz25 and repo makefun-last-words-one-percent (NOT shields.io badges) + referral link https://make.fun/r/v4m1pbv2. Copy the badge format from ~/workspace/makefun-alarm-clock-excuse/README.md.
+3. `LICENSE` — MIT with `SPDX-License-Identifier: MIT` as the FIRST line (kit check fails license_osi without it).
+4. `prompt.txt` — your verbatim FIRST message for this task (copy it exactly).
+
+## Build steps
+1. Write the files, commit, push to main on the repo above (git init + remote add, or clone the empty repo first). Record the full 40-char commit SHA.
+2. Create the empty usage file: ~/workspace/goals/make-fun-bounty-entries-all-nine-projects/hidden_files/muse-usage-u-jackxyz72-last-words-at-one-percent-e9892506.jsonl (0 bytes for now — Muse writes your usage rows only once your run completes; the parent re-bundles with them afterwards).
+3. Bundle ONLY your session (find your own session file under ~/agents/agent-<your-id>/sessions/<your-id>.jsonl; NEVER the parent session):
+   `cd <kit-dir> && node cli/makefun.mjs bundle --repo ~/workspace/makefun-last-words-one-percent --out ~/workspace/makefun-u-jackxyz72-last-words-at-one-percent-e9892506/transcripts.tar.gz --session <your session jsonl> --no-discover --no-family --muse-usage <usage file above> --prompt-file ~/workspace/makefun-last-words-one-percent/prompt.txt --prompt-origin scheduled --prompt-via makefun-new-bounty-watch --mcp none --harness muse-app --model ipnext/avocado-5.17-v2 --provider ipnext --effort default`
+4. Leak check: extract the bundle to a temp dir and grep for real secrets (live `sk-` + 16–20 chars, `ghp_`/`gho_`, `AKIA`, `xox`, `AIza`, private-key blocks, JWT). If ANY real secret matches, STOP and report it — do not submit. (Loose `sk-` hits that are literal instruction wording in your brief/prompt.txt are not secrets; say so explicitly.)
+5. Kit check: `node cli/makefun.mjs check --kit . --repo ~/workspace/makefun-last-words-one-percent --commit <sha> --transcripts ~/workspace/makefun-u-jackxyz72-last-words-at-one-percent-e9892506/transcripts.tar.gz` — expect 13/0 with ONLY thinking_priced failing (0 usage rows, expected while your run is still going). If anything else fails, fix it and re-check.
+6. Write ~/workspace/makefun-u-jackxyz72-last-words-at-one-percent-e9892506/SUBMIT-STATUS.md mirroring ~/workspace/makefun-u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/SUBMIT-STATUS.md structure: entry line + why it wins, repo URL, commit SHA, GitHub About verification, status READY (not submitted), the thinking_priced blocker, parent finish steps (muse.db usage-row SELECT for YOUR agent_id, re-bundle command, leak check, re-check, submit command with --competition u-jackxyz72-last-words-at-one-percent-e9892506 --repo-url https://github.com/Rezzrizz25/makefun-last-words-one-percent --keypair ~/.solana/agent-wallet.json --title "Last Words at One Percent" and the same prompt/harness/model flags), bundle sha256, leak-check result, kit-check result, deadlines (entries close Thu 04 Dec 2026 02:15 +08; result due Sat 26 Dec 2026 06:15 +08; result check to be scheduled Sat 26 Dec 2026 09:06 +08).
+
+## Rules
+- Never write API keys to disk. Never push entry secrets. Never bundle the parent session. Do NOT rely on --exclude-turns to scrub anything — bundle only your session file.
+- Do NOT submit anything yourself. Your run ends with the bundle + SUBMIT-STATUS.md ready for the parent.
+- Report back: entry line, commit SHA, bundle sha256, kit-check tally, your agent_id and session file path.
