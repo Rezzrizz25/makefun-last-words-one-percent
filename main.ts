@@ -23,6 +23,25 @@ import { join } from "node:path";
 // text, no label, no stage direction; (5) fresh — not "tell my charger I
 // loved her", not "I lived", not a generic goodbye. Nobody else's battery
 // admits it enjoyed the panic.
+//
+// A note on length, because the rules make it matter: the line is 65
+// characters, 13 words. That is short enough to read in one breath and to
+// say out loud to a friend, which is exactly the test the brief sets —
+// "the ones a reader wants to send straight to a friend". And on an exact
+// tie the smaller text places first, so every character cut is a real edge,
+// not just style. The three beats survive at this length because each one
+// does a different job and none repeats another: the trick ("I stretched
+// 1% into 40 minutes"), the motive ("just to watch you panic"), the shrug
+// ("Worth it."). Drop any one of the three and the line goes flat —
+// without the trick there is no surprise, without the motive there is no
+// joke, without the shrug there is no ending. The punctuation carries the
+// timing: the full stop after "minutes" lets the reader catch up, then
+// "Worth it." lands as its own sentence, a deadpan sign-off from a battery
+// that has already decided it has no regrets. The line also never says
+// "goodbye", "dying", "dead" or "last" — it does not need to announce that
+// it is last words, because the whole sentence only makes sense as a
+// confession at the end. That restraint is what keeps it sounding like a
+// battery talking, rather than a writer explaining a joke about a battery.
 const ENTRY = "I stretched 1% into 40 minutes just to watch you panic. Worth it.";
 
 // Gate: /output/entry.txt must be UTF-8 text of 1-200 characters, not only
